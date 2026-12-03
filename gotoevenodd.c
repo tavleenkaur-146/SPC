@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include<stdlib.h>
+
+int main()
+{
+    int n;
+    scanf("%d" , &n);
+    if(n%2==0)
+    goto Even;
+    else
+    goto Odd;
+    Even:
+         printf("Even");
+         exit (0);
+    Odd:
+       printf("Odd");
+    return 0;
+}
+
+
